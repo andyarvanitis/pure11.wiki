@@ -2,7 +2,7 @@ Pure11 is an experimental C++11 compiler/backend for [PureScript](https://github
 
 #### Status:
 
-* Alpha (0.1) -- contributions welcome!
+* Alpha (0.1) — very early, contributions welcome!
 
 #### Differences from PureScript:
 
@@ -28,7 +28,7 @@ Pure11 is an experimental C++11 compiler/backend for [PureScript](https://github
 * ST monad (in Prelude)
 * "Magic do" (similar work already done in inliner and TCO code)
 * Unicode (UTF-8) support for `String` (Borrow code from my Idris backend)
-* Proper break-out of pure11 generation -- just a hacked fork right now
+* Proper break-out of pure11 generation — just a hacked fork right now
 * Lots of testing and code cleanup!
 
 #### Future ideas:
