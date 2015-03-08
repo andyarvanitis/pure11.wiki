@@ -1,6 +1,4 @@
-## Welcome to the pure11 wiki!
-
-An experimental C++11 "backend" for PureScript: generates "sane" and performant C++11 code. Attempts to stay as compatible as possible with PureScript, with the exception of foreign import code and items described below.
+Pure11 is an experimental C++11 compiler/backend for PureScript. It generates "sane" and performant C++11 code. It attempts to stay as compatible as possible with PureScript, with the exception of foreign import code and items described below.
 
 #### Status:
 
