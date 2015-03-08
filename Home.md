@@ -1,63 +1,42 @@
-Welcome to the PureScript wiki! This wiki is meant to be a collaborative effort, so please feel free to add/edit content where it is appropriate to do so.
+## Welcome to the pure11 wiki!
 
-## Introduction
+An experimental C++11 "backend" for PureScript: generates "sane" and performant C++11 code. Attempts to stay as compatible as possible with PureScript, with the exception of foreign import code and items described below.
 
-PureScript is a small strongly, statically typed compile-to-JS language with a number of interesting features, such as:
+#### Status:
 
-- Type Inference
-- Higher Kinded Polymorphism
-- Support for basic Javascript types
-- Extensible records
-- Extensible effects
-- Optimizer rules for generation of efficient Javascript
-- Pattern matching
-- Simple FFI
-- Modules
-- Rank N Types
-- Do Notation
-- Tail-call elimination
-- Type Classes
+* Alpha (0.1) -- contributions welcome!
 
-## Basics
+#### Differences from PureScript:
 
-- [Related Projects](https://github.com/purescript/purescript/wiki/Related-Projects)
-- [Differences from Haskell](https://github.com/purescript/purescript/wiki/Differences-from-Haskell)
+* Inline code (foreign imports) are C++11 instead of JavaScript
+* Built in `Int` (C++ `int`), `Integer` (C++ `long long`), Char (C++ `char`) primitive typs
+* Compiler is `pcc` instead of `psc` or `psc-make`, and only supports `make` mode
+  - Generates a simple CMake file for easy experimentation
 
-## Libraries
+#### Other notes:
 
-- [Recommended Libraries](https://github.com/purescript/purescript/wiki/Recommended-Libraries)
-- [Style Guide](https://github.com/purescript/purescript/wiki/Style-Guide)
-- [24 Days of PureScript 2014](https://gist.github.com/paf31/8e9177b20ee920480fbc)
+* `String` type corresponds to `std::string`
+* Built-in lists use a custom, STL-like `shared_list` (immutable list) type
+  - Built-in conversions to `std::vector`
+  - Built-in conversions to `std::string` for `Char` list
+* `Number` is C++ `double` type, with `Double` and `Float` aliases
+* `std::shared_ptr` used for automatic memory management, where appropriate
 
-## Tools
+#### TO-DO:
 
-- [Editor and tool support](https://github.com/purescript/purescript/wiki/Editor-and-tool-support)
-- [Pursuit search engine](http://pursuit.purescript.org)
+* Optimized `newtype` (some work already done, but disabled)
+* Support for `type` in generator (e.g. generate C++11 `using`)
+* Introduce `Char` literals (make similar to Haskell's) to language
+* ST monad (in Prelude)
+* "Magic do" (similar work already done in inliner and TCO code)
+* Unicode (UTF-8) support for `String` (Borrow code from my Idris backend)
+* Proper break-out of pure11 generation -- just a hacked fork right now
+* Lots of testing and code cleanup!
 
-## Development Environments
+#### Future ideas:
 
-- [PureScript and Docker](https://github.com/purescript/purescript/wiki/PureScript-and-Docker)
-- [PureScript and NixOS](https://pr06lefs.wordpress.com/2015/01/11/get-started-with-purescript-on-nixos/)
-
-## Articles
-
-- [First Steps With PureScript - Solving Project Euler #1](https://github.com/purescript/purescript/wiki/First-Steps-With-PureScript---Solving-Project-Euler-%231)
-- [Handling Native Effects with the Eff Monad](https://github.com/purescript/purescript/wiki/Handling-Native-Effects-with-the-Eff-Monad)
-- [JavaScript Interop](https://github.com/purescript/purescript/wiki/JavaScript-Interop)
-- [FFI Tips](https://github.com/purescript/purescript/wiki/FFI-tips)
-- [Test your Javascript with QuickCheck](https://github.com/purescript/purescript/wiki/Test-your-Javascript-with-QuickCheck)
-
-## Language Guide
-
-This guide is taken from the old compiler documentation. The [PureScript Book](https://leanpub.com/purescript/read) is the recommended approach to learning the language, since it covers more material in greater depth.
-
-- [Intro](https://github.com/purescript/purescript/wiki/Language-Guide:-Intro)
-- [Getting Started](https://github.com/purescript/purescript/wiki/Language-Guide:-Getting-Started)
-- [Types](https://github.com/purescript/purescript/wiki/Language-Guide:-Types)
-- [Kinds](https://github.com/purescript/purescript/wiki/Language-Guide:-Kinds)
-- [Syntax](https://github.com/purescript/purescript/wiki/Language-Guide:-Syntax)
-- [Type Classes](https://github.com/purescript/purescript/wiki/Language-Guide:-Type-Classes)
-- [Pattern Matching](https://github.com/purescript/purescript/wiki/Language-Guide:-Pattern-Matching)
-- [Modules](https://github.com/purescript/purescript/wiki/Language-Guide:-Modules)
-- [FFI](https://github.com/purescript/purescript/wiki/Language-Guide:-FFI)
-- [Records](https://github.com/purescript/purescript/wiki/Language-Guide:-Records)
+* Instance names aren't used in generated C++11 code - possibly make them optional
+* Compiler options for memory mangagement
+* `BigInt` via GNU GMP, possibly replacing current implementation of `Integer`
+* Stricter exports in C++ code
+* Use C++ operator overloading where supported
