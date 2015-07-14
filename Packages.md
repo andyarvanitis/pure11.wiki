@@ -1,4 +1,4 @@
-#### Standard packages currently building (least lightly tested)
+#### Standard packages currently building (lightly tested)
 
 * purescript-arrays*
 * purescript-assert*
