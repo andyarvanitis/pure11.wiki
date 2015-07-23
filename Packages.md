@@ -14,7 +14,10 @@
 * purescript-maybe
 * purescript-monoid
 * purescript-prelude*
+* purescript-profunctor
 * purescript-st*
 * purescript-tuples
+* purescript-validation
+
 
 \* requires FFI, please use version from [pure14 repo](https://github.com/pure14)
