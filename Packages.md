@@ -7,6 +7,7 @@
 * purescript-control
 * purescript-distributive
 * purescript-eff*
+* purescript-either
 * purescript-foldable-traversable*
 * purescript-identity
 * purescript-invariant
