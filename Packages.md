@@ -20,4 +20,4 @@
 * purescript-validation
 
 
-\* requires FFI or removal of rank-N types, please use version from [pure14 repo](https://github.com/pure14)
+\* requires FFI or removal of rank-N types, please use version from [pure14 org](https://github.com/pure14)
