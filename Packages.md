@@ -7,11 +7,11 @@
 * purescript-control
 * purescript-distributive
 * purescript-eff*
-* purescript-either
+* purescript-either*
 * purescript-foldable-traversable*
 * purescript-identity
 * purescript-invariant
-* purescript-maybe
+* purescript-maybe*
 * purescript-monoid
 * purescript-prelude*
 * purescript-profunctor
@@ -20,4 +20,4 @@
 * purescript-validation
 
 
-\* requires FFI, please use version from [pure14 repo](https://github.com/pure14)
+\* requires FFI or removal of rank-N types, please use version from [pure14 repo](https://github.com/pure14)
