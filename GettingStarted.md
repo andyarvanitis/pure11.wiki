@@ -6,7 +6,7 @@ This assumes you are running OS X or a Unix-like system (Linux, *BSD, etc.), and
 
 3. Create a working directory wherever you like. From the purescript source tree, copy `pcc/Makefile.example` to it, renaming it to `Makefile` (no extension).
 
-4. Create a `src` directory in this working directory, which will be where you will place your own source files.
+4. Create a `src` directory in this working directory, which will be where you will place your own PureScript source files.
 
 5. Edit your `Makefile` to your liking if you want it to use different locations for the `pcc` executable or PureScript packages.
 
