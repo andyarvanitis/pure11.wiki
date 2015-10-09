@@ -1,4 +1,4 @@
-Assumes you are running OS X or a Unix-like system (Linux, *BSD, etc.), and already have the ability to [build PureScript] (http://www.purescript.org/download/). Instead of cloning the repository in the instructions, make sure to use [this project's repo](https://github.com/andyarvanitis/pure14).
+This assumes you are running OS X or a Unix-like system (Linux, *BSD, etc.), and already have the ability to [build PureScript] (http://www.purescript.org/download/). Instead of cloning the repository in the instructions, make sure to use [this project's repo](https://github.com/andyarvanitis/pure14).
 
 1. Make sure you have developer tools for your system installed. For OS X, you'll need a recent version of Xcode. For Linux, etc., you need gcc 4.9.2 or later, including g++ support. You can also use clang 3.5 or later, but it still requires gcc for its C++ standard libraries.
 
