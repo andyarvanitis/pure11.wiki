@@ -1,2 +1,3 @@
-Please go to the [pure11 wiki](https://github.com/pure11/pure11/wiki)
+* [Changes from older (purescript fork) implementation](Changes)
 
+* [The Foreign import mechanism](FFI)
