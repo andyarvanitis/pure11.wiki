@@ -22,4 +22,4 @@
       FOREIGN_END
       ```
 
-* See the [standard library implementations](https://github.com/andyarvanitis/purescript-cpp-ffi) for more examples
+* See the [standard library implementations](https://github.com/andyarvanitis/purescript-native-ffi) for more examples
