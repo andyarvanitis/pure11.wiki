@@ -22,3 +22,4 @@ Example [blink_ffi.cpp](https://gist.github.com/andyarvanitis/fe8a3ede6f3f2091d5
 * The sample "blink" program above was only tested on a recent Arduino Uno
 * Most Arduino devices have very little flash and RAM ([the Uno has 2 KB RAM](https://store.arduino.cc/usa/arduino-uno-rev3)), so it's probably very easy to write a program which can exceed either
 * This setup was tested on macOS Mojave
+* Using this is probably not for beginners – it's more complicated than using the Arduino IDE
