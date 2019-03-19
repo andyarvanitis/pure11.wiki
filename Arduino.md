@@ -7,12 +7,12 @@ Example [blink.purs](https://gist.github.com/andyarvanitis/ecd467efd99667e40521b
 Example [blink_ffi.cpp](https://gist.github.com/andyarvanitis/fe8a3ede6f3f2091d5933ffab48fb629)
 
 #### Prerequisites
-* Familiarity with [Arduino](https://www.arduino.cc) and its [IDE](https://www.arduino.cc/en/Main/Software)
+* Familiarity with [Arduino](https://www.arduino.cc) and its [IDE](https://www.arduino.cc/en/Main/Software) (and installed)
 * [Boost](https://www.boost.org) libraries installed (using your system's package manager is easiest)
 * This fork of [ArduinoSTL](https://github.com/andyarvanitis/ArduinoSTL) cloned somewhere
 * Some of these files copied and others removed:
   ```bash
-     $ cp -R $(ARDUINO_SDK_BASE)/Java/hardware/arduino/avr/cores/arduino $(FFI_SRC)/
+     $ cp -R $(ARDUINO_IDE_BASE)/Java/hardware/arduino/avr/cores/arduino $(FFI_SRC)/
      $ rm $(FFI_SRC)/arduino/hooks.cpp
      $ rm $(FFI_SRC)/arduino/main.cpp
   ```  
