@@ -2,4 +2,4 @@
 
 * [The Foreign import/export mechanism](FFI)
 
-* [Arduino (very much WIP)](Arduino)
+* [Arduino (WIP)](Arduino)
