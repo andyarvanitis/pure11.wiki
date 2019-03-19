@@ -8,6 +8,7 @@ Example [blink_ffi.cpp](https://gist.github.com/andyarvanitis/fe8a3ede6f3f2091d5
 
 #### Prerequisites
 * Familiarity with [Arduino](https://www.arduino.cc) and its [IDE](https://www.arduino.cc/en/Main/Software) (and installed)
+* Familiarity with native command line tools, especially GNU Make
 * [Boost](https://www.boost.org) libraries installed (using your system's package manager is easiest)
 * This fork of [ArduinoSTL](https://github.com/andyarvanitis/ArduinoSTL) cloned somewhere
 * Some of these files copied and others removed:
