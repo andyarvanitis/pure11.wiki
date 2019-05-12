@@ -4,4 +4,4 @@
 
 * [Arduino (WIP)](Arduino)
 
-* [Using alternative memory allocators (jemalloc)](AltMemory)
+* [Using alternative memory allocators (jemalloc)](Memory)
