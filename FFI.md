@@ -1,4 +1,4 @@
-### Foreign exports
+### C++11 target foreign exports
 
 * Foreign values are resolved dynamically/lazily (and "cached" thereafter), so you don't need to define all of them right away. If needed and missing during runtime, an exception will be thrown. Using a source-level debugger which supports C++ will reveal the missing implementation easily enough.
 
