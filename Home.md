@@ -1,7 +1,7 @@
-* [Changes from older (purescript fork) implementation](Changes)
+* [C++11: Changes from the older (purescript fork) implementation](Changes)
 
-* [The Foreign import/export mechanism](FFI)
+* [C++11: The foreign import/export mechanism](FFI)
 
-* [Arduino (WIP)](Arduino)
+* [C++11: Arduino (WIP)](Arduino)
 
-* [Using alternative memory allocators (jemalloc)](Memory)
+* [C++11: Using alternative memory allocators (jemalloc)](Memory)
