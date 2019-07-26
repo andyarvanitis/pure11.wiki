@@ -1,5 +1,7 @@
 ## WIP
 
+#### Note: For the C++11 target only
+
 Example [Makefile](https://gist.github.com/andyarvanitis/08e85096dc1df162d73dc047bec881c1)
 
 Example [blink.purs](https://gist.github.com/andyarvanitis/ecd467efd99667e40521bdcc570f5022)
