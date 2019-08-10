@@ -5,7 +5,7 @@ $ spago build -- -g corefn && psgo
 
 you add a couple of Go environment variables:
 ```bash
-spago build -- -g corefn && GOOS=js GOARCH=wasm GOFLAGS="-o=main.wasm" psgo
+spago build -- -g corefn && GOOS=js GOARCH=wasm GOFLAGS=-o=main.wasm psgo
 ```
 
 You can then test it using the instructions from the [relevant section of the Go wiki](https://github.com/golang/go/wiki/WebAssembly#getting-started).
