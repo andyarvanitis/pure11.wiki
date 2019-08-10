@@ -5,3 +5,5 @@
 * [C++11: Arduino (WIP)](Arduino)
 
 * [C++11: Using alternative memory allocators (jemalloc)](Memory)
+
+* [Golang: WebAssembly](Wasm-via-Golang)
