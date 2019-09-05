@@ -6,4 +6,6 @@
 
 * [C++11: Using alternative memory allocators (jemalloc)](Memory)
 
+* [Golang: The foreign import/export mechanism](FFI-Go)
+
 * [Golang: WebAssembly](Wasm-via-Golang)
