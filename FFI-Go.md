@@ -1,3 +1,12 @@
+### Go target foreign exports
+
+* Foreign values are resolved dynamically/lazily (and "cached" thereafter), so you don't need to define all of them right away. If needed and missing during runtime, a `panic` will be thrown.
+
+* To implement foreign values to be exported:
+  1. TBD
+
+* See the [standard library implementations](https://github.com/andyarvanitis/purescript-native-go-ffi) for more examples
+
 #### Some basic conventions used in the Go FFI code (not absolutely required, but please try to follow them)
 * Run your code through `gofmt`
 * Use provided type alias `Any` instead of `interface{}`
@@ -25,4 +34,3 @@
       ...
     }
     ```
-
